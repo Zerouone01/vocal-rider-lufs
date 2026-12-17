@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+*.db
+*.sqlite*
+logs/
+*.log
+_state.json
+.DS_Store
+*.app/
+dist/
+build/
+*.egg-info/
+LUFS_REPORT.txt
